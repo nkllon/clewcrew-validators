@@ -51,10 +51,10 @@ test = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/clewcrew/clewcrew-validators"
-Documentation = "https://clewcrew.dev/docs/validators"
-Repository = "https://github.com/clewcrew/clewcrew-validators"
-"Bug Tracker" = "https://github.com/clewcrew/clewcrew-validators/issues"
+Homepage = "https://github.com/nkllon/clewcrew-validators"
+Documentation = "https://github.com/nkllon/clewcrew-validators#readme"
+Repository = "https://github.com/nkllon/clewcrew-validators"
+"Bug Tracker" = "https://github.com/nkllon/clewcrew-validators/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/clewcrew_validators"]
